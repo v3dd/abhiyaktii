@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhiyakti Garba Mahotsav - UI Clone</title>
+  <style>
+    :root {
+      --maroon:#7b0f0f;
+      --yellow:#ffd24d;
+      --muted:#666;
+      --card-bg:#fff;
+      --screen-bg:#f6f5f4;
+      --shadow: 0 6px 18px rgba(0,0,0,0.12);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    body {
+      background:#ececec;
+      margin:0;
+      padding:0;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+    }
+
+    .phone-wrap {
+      width:100%;
+      max-width:420px;
+      margin:20px;
+      background: linear-gradient(180deg,#f3f3f3 0%, #ffffff 100%);
+      border-radius: 24px;
+      padding: 18px 14px 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .screen {
+      background: var(--screen-bg);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    header {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding-bottom:8px;
+      border-bottom: 1px solid #eee;
+    }
+    header h1 {
+      font-size:16px;
+      margin:0;
+      color:#222;
+      font-weight:600;
+    }
+    header .signal {
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .card {
+      background:var(--card-bg);
+      border-radius:18px;
+      padding:14px;
+      margin-top:14px;
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      flex-wrap:wrap;
+    }
+
+    .info {
+      flex:1 1 200px;
+      min-width:0;
+    }
+
+    .name {
+      font-size:20px;
+      font-weight:700;
+      margin:0 0 4px 0;
+      color:#111;
+    }
+    .meta {
+      color:var(--muted);
+      font-size:13px;
+      margin-bottom:8px;
+    }
+
+    .row-label {font-size:13px;color:var(--muted);margin-top:6px}
+    .row-value {font-weight:600;color:#111;font-size:14px;margin-top:4px}
+
+    .photo-box {
+      width:96px;
+      height:96px;
+      background:#efefef;
+      border-radius:8px;
+      flex-shrink:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      border:2px solid #fff;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+    .photo-box img {width:100%;height:100%;object-fit:cover;display:block}
+
+    .details {padding:12px 0 0 0;}
+
+    .buttons {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap:10px;
+      margin-top:14px;
+    }
+    .btn {
+      background:var(--maroon);
+      color:#fff;
+      border-radius:8px;
+      padding:10px 8px;
+      text-align:center;
+      font-weight:700;
+      cursor:pointer;
+      border: none;
+      box-shadow: 0 3px 0 rgba(0,0,0,0.06) inset;
+    }
+    .btn:active {transform:translateY(1px)}
+
+    .scan-wrap {display:flex;flex-direction:column;align-items:center;margin-top:16px}
+    .scan-btn {
+      width:100%;
+      border-radius:10px;
+      padding:14px 18px;
+      background:var(--yellow);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      font-weight:800;
+      font-size:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.12);
+      max-width:340px;
+    }
+
+    .scan-icon {
+      width:28px;height:22px;border-radius:4px;background:#222;display:inline-block;position:relative;
+    }
+    .scan-icon:before,.scan-icon:after {content:'';position:absolute;background:#fff}
+    .scan-icon:before {height:2px;width:14px;left:5px;top:9px}
+    .scan-icon:after {height:8px;width:8px;right:4px;top:7px}
+
+    .last-scan {font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="phone-wrap">
+    <div class="screen">
+      <header>
+        <h1>Abhivyakti Garba Mahotsav</h1>
+        <div class="signal">5G · 82%</div>
+      </header>
+
+      <div class="card">
+        <div class="info">
+          <div class="name">Ved Aherwar</div>
+          <div class="meta">Male | 21 yrs</div>
+
+          <div class="details">
+            <div class="row-label">Batch Timing</div>
+            <div class="row-value">04:15 - 05:15 PM</div>
+
+            <div class="row-label">Venue</div>
+            <div class="row-value">Maharana Pratap Bhawan (Char Imli)</div>
+
+            <div class="row-label">Location</div>
+            <div class="row-value">Char Imli, Bhopal</div>
+          </div>
+        </div>
+
+        <div class="photo-box">
+          <img src="photov.jpg" alt="photo" />
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn">Photo ID</button>
+        <button class="btn">Receipt</button>
+        <button class="btn">ID Card</button>
+        <button class="btn">Invoice</button>
+      </div>
+
+      <div class="scan-wrap">
+        <div class="scan-btn" id="scanBtn">
+          <span class="scan-icon" aria-hidden></span>
+          <span>SCAN</span>
+        </div>
+        <div class="last-scan" id="lastScan">Last Scan at 25-09-2025 23:09:37</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const lastScan = document.getElementById('lastScan');
+    document.getElementById('scanBtn').addEventListener('click', ()=>{
+      const now = new Date();
+      const dd = String(now.getDate()).padStart(2,'0');
+      const mm = String(now.getMonth()+1).padStart(2,'0');
+      const yyyy = now.getFullYear();
+      const hh = String(now.getHours()).padStart(2,'0');
+      const min = String(now.getMinutes()).padStart(2,'0');
+      const sec = String(now.getSeconds()).padStart(2,'0');
+      lastScan.textContent = `Last Scan at ${dd}-${mm}-${yyyy} ${hh}:${min}:${sec}`;
+    });
+  </script>
+</body>
+</html>
